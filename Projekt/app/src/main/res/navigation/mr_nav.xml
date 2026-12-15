@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mr_nav"
+    app:startDestination="@id/login">
+
+    <fragment
+        android:id="@+id/wordQuery"
+        android:name="com.example.moonrune.WordQuery"
+        android:label="fragment_word_query"
+        tools:layout="@layout/fragment_word_query" >
+        <action
+            android:id="@+id/action_wordQuery_to_login"
+            app:destination="@id/login" />
+        <action
+            android:id="@+id/action_wordQuery_to_wordCreate"
+            app:destination="@id/wordCreate" />
+        <argument
+            android:name="Username"
+            app:argType="string"
+            android:defaultValue="MISSING_USERNAME" />
+        <argument
+            android:name="aToken"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_wordQuery_to_nextwordDisplay"
+            app:destination="@id/nextwordDisplay" />
+    </fragment>
+    <fragment
+        android:id="@+id/login"
+        android:name="com.example.moonrune.Login"
+        android:label="fragment_login"
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_login_to_wordQuery"
+            app:destination="@id/wordQuery" />
+    </fragment>
+    <fragment
+        android:id="@+id/wordCreate"
+        android:name="com.example.moonrune.WordCreate"
+        android:label="fragment_word_create"
+        tools:layout="@layout/fragment_word_create" >
+        <argument
+            android:name="Username"
+            app:argType="string" />
+        <argument
+            android:name="aToken"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_wordCreate_to_wordQuery"
+            app:destination="@id/wordQuery" />
+    </fragment>
+    <fragment
+        android:id="@+id/nextwordDisplay"
+        android:name="com.example.moonrune.nextwordDisplay"
+        android:label="fragment_nextword_display"
+        tools:layout="@layout/fragment_nextword_display" >
+        <action
+            android:id="@+id/action_nextwordDisplay_to_wordQuery"
+            app:destination="@id/wordQuery" />
+        <action
+            android:id="@+id/action_nextwordDisplay_to_login"
+            app:destination="@id/login" />
+        <argument
+            android:name="Username"
+            app:argType="string"
+            android:defaultValue="Placeholder_TextName" />
+        <argument
+            android:name="Desc"
+            app:argType="string"
+            android:defaultValue="PlaceholderDesc" />
+        <argument
+            android:name="Pro"
+            app:argType="string" />
+        <argument
+            android:name="aToken"
+            app:argType="string" />
+        <argument
+            android:name="Likes"
+            app:argType="integer" />
+    </fragment>
+</navigation>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- custom_recyclerview_item.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Name TextView -->
+    <TextView
+        android:id="@+id/text_name"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <!-- Pronunciation TextView -->
+    <TextView
+        android:id="@+id/text_pronunciation"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:textSize="14sp" />
+
+    <!-- Description TextView -->
+    <TextView
+        android:id="@+id/text_description"
+        android:layout_width="match_parent"
+        android:layout_height="66dp"
+        android:layout_marginTop="8dp"
+        android:textSize="16sp" />
+
+    <!-- Like Button -->
+
+    <!-- Like Button -->
+
+
+
+    <Button
+        android:id="@+id/button_like"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Like" />
+
+    <Button
+        android:id="@+id/button_dislike"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Dislike" />
+
+
+    <!-- Comment TextField -->
+    <EditText
+        android:id="@+id/edit_comment"
+        android:layout_width="381dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="8dp"
+        android:hint="Add a comment..." />
+
+    <Button
+        android:id="@+id/button_post"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Post" />
+
+    <!-- RecyclerView for Comments -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_comments"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
